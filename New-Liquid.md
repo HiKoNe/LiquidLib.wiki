@@ -31,3 +31,29 @@ namespace TestLiquid.Liquids.Oil
         }
     }
 }
+```
+### BucketTexture
+Using for Bucket item.
+
+### LiquidTexture | SlopeTexture | WaterfallTexture | FlowTexture 
+Using for Liquid.
+
+## SetStaticDefaults()
+Using for set liquid property:
+### Opacity
+The opacity of this liquid.
+### WaterfallLength
+The waterfall length of this liquid.
+### DustCount
+The dust count of this liquid.
+### DustType
+The dust type of this liquid.
+### SoundType
+The sound of this liquid.
+### SoundStyle
+The sound style of this liquid.
+### Delay
+The delay of this liquid.
+### LiquidCollision(int)
+TileType: Tile id for collision liquids.
+Sound: Sound for collision liquids.
