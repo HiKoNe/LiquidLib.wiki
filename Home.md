@@ -1,1 +1,1 @@
-Welcome to the HiLiquidLib wiki!
+Welcome to the LiquidLib wiki!
