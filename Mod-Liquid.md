@@ -50,11 +50,11 @@ Info for next description:
 * `ModLiquid` - **Mod liquid extension.**
 
 ## Abstract properties (necessarily)
-* `BucketTexture` - **Texture of Bucket.** 
-* `LiquidTexture` - **Texture of Liquid.** 
-* `SlopeTexture` - **Texture of Slopes.** 
-* `WaterfallTexture` - **Texture of Waterfall.** 
-* `FlowTexture` - **Texture of Flow.** 
+* `BucketTexture` - **Texture of Bucket.** https://i.ibb.co/1dWt9rv/oil-bucket.png
+* `LiquidTexture` - **Texture of Liquid.** https://i.ibb.co/MZyvZvb/oil-liquid.png
+* `SlopeTexture` - **Texture of Slopes.** https://i.ibb.co/yV1qfF5/oil-slope.png
+* `WaterfallTexture` - **Texture of Waterfall.** https://i.ibb.co/qyS7yPH/oil-waterfall.png
+* `FlowTexture` - **Texture of Flow.** https://i.ibb.co/M1w6tzm/oil-flow.png
 
 ## Properties
 All properties are set in the method `SetStaticDefaults()`
