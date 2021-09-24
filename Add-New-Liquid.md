@@ -1,4 +1,4 @@
-Пример кода для новой жидкости (Нефть):
+Sample code for a new fluid (Oil):
 ```
 using LiquidLib;
 using Terraria.ID;
@@ -36,17 +36,25 @@ namespace TestLiquid.Liquids.Oil
     }
 }
 ```
-## Класс
+Info for next description:
+
+(...) - Value type
+
+[...] - Value range
+
+{...} - Default value
+
+## Class
 * `using LiquidLib` - Добавление библиотеки.
 * `class Oil` - Имя класса будет именем жидкости по умолчанию.
 * `ModLiquid` - Расширение для Модовой Жидкости.
 
-## Абстрактные(обязательные) свойства
-* `BucketTexture` - Текстура Ведра.
-* `LiquidTexture` - Текстура Жидкости.
-* `SlopeTexture` - Текстура Склона.
-* `WaterfallTexture` - Текстура Водопада.
-* `FlowTexture` - Текстура Потока.
+## Abstract property (necessarily)
+* `BucketTexture` - Texture of Bucket.
+* `LiquidTexture` - Texture of Liquid.
+* `SlopeTexture` - Texture of Slopes.
+* `WaterfallTexture` - Texture of Waterfall.
+* `FlowTexture` - Texture of Flow.
 
 ## Свойства
 Все свойства устанавливаются в методе `SetStaticDefaults()`
