@@ -1,3 +1,5 @@
 Welcome to the LiquidLib wiki!
 
-_Here you will find all the information about this library._
+**Here you will find all the information about this library.**
+
+_my patron https://www.patreon.com/hikone_
