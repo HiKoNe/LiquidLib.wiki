@@ -45,41 +45,41 @@ Info for next description:
 {...} - Default value
 
 ## Class
-* `using LiquidLib` - Add lib.
-* `class Oil` - The class name will be the default liquid name.
-* `ModLiquid` - Mod liquid extension.
+* `using LiquidLib` - **Add lib.**
+* `class Oil` - **The class name will be the default liquid name.**
+* `ModLiquid` - **Mod liquid extension.**
 
 ## Abstract properties (necessarily)
-* `BucketTexture` - Texture of Bucket. 
-* `LiquidTexture` - Texture of Liquid. 
-* `SlopeTexture` - Texture of Slopes. 
-* `WaterfallTexture` - Texture of Waterfall. 
-* `FlowTexture` - Texture of Flow. 
+* `BucketTexture` - **Texture of Bucket.** 
+* `LiquidTexture` - **Texture of Liquid.** 
+* `SlopeTexture` - **Texture of Slopes.** 
+* `WaterfallTexture` - **Texture of Waterfall.** 
+* `FlowTexture` - **Texture of Flow.** 
 
 ## Properties
 All properties are set in the method `SetStaticDefaults()`
-* `Opacity` (float) [0f-1f] {0f} - Opacity of liquid.
-* `WaterfallLength` (int) [0-10] {5} - Length of waterfall.
-* `DustCount` (int) [any] {-1} - Number of particles in a splash.
-* `DustType ` (int) [any] {-1} - Type of particles in a splash.
-* `Sound` (LegacySoundStyle) [new] {null} - Sound of splash.
-* `Delay` (int) [any] {0} - Liquid delay, aka viscosity.
-* `WaveMaskStrength` (byte) [any] {0} - Power of wave.
-* `ViscosityMask` (byte) [any] {0} - Wave viscosity.
+* `Opacity` (float) [0f-1f] {0f} - **Opacity of liquid.**
+* `WaterfallLength` (int) [0-10] {5} - **Length of waterfall.**
+* `DustCount` (int) [any] {-1} - **Number of particles in a splash.**
+* `DustType ` (int) [any] {-1} - **Type of particles in a splash.**
+* `Sound` (LegacySoundStyle) [new] {null} - **Sound of splash.**
+* `Delay` (int) [any] {0} - **Liquid delay, aka viscosity.**
+* `WaveMaskStrength` (byte) [any] {0} - **Power of wave.**
+* `ViscosityMask` (byte) [any] {0} - **Wave viscosity.**
 
 ## Auto Properties
 These properties are readable. You can use them for your own purposes.
-* `Type` (int) - Type of this liquid.
-* `BucketType` (int) - Bucket type for this liquid.
-* `Mod` (Mod) - This mod. (lib)
-* `Name` (string) - Name of this liquid. (You can change this, override this)
-* `FullName` (string) - Full internal name of this liquid.
+* `Type` (int) - **Type of this liquid.**
+* `BucketType` (int) - **Bucket type for this liquid.**
+* `Mod` (Mod) - **This mod. (lib)**
+* `Name` (string) - **Name of this liquid. (You can change this, override this)**
+* `FullName` (string) - **Full internal name of this liquid.**
 
 ## Methods
-* `void SetStaticDefaults()` {void} - Used for set properties.
-* `void OnCollision(int i, int j, Entity entity)` {void} - Called whenever any entity is in this liquid.
-* `bool OnInLiquid(Entity entity)` {true} - Called once if any entity has entered this liquid.
-* `bool OnOutLiquid(Entity entity)` {true} - Called once if any entity has left this liquid.
-* `bool OnUpdate(Liquid liquid)` {true} - Called every time this fluid is refreshed.
-* `bool OnBucket(Item bucket)` {true} - Called every time a bucket of this liquid is used.
-* `void OnTilePlaceByLiquid(int i, int j, int liquidType)` {void} - Called once after this liquid has caused a reaction with another liquid.
+* `void SetStaticDefaults()` {void} - **Used for set properties.**
+* `void OnCollision(int i, int j, Entity entity)` {void} - **Called whenever any entity is in this liquid.**
+* `bool OnInLiquid(Entity entity)` {true} - **Called once if any entity has entered this liquid.**
+* `bool OnOutLiquid(Entity entity)` {true} - **Called once if any entity has left this liquid.**
+* `bool OnUpdate(Liquid liquid)` {true} - **Called every time this fluid is refreshed.**
+* `bool OnBucket(Item bucket)` {true} - **Called every time a bucket of this liquid is used.**
+* `void OnTilePlaceByLiquid(int i, int j, int liquidType)` {void} - **Called once after this liquid has caused a reaction with another liquid.**
