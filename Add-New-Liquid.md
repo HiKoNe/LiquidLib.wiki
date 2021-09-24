@@ -45,41 +45,41 @@ Info for next description:
 {...} - Default value
 
 ## Class
-* `using LiquidLib` - Добавление библиотеки.
-* `class Oil` - Имя класса будет именем жидкости по умолчанию.
-* `ModLiquid` - Расширение для Модовой Жидкости.
+* `using LiquidLib` - Add lib.
+* `class Oil` - The class name will be the default liquid name.
+* `ModLiquid` - Mod liquid extension.
 
-## Abstract property (necessarily)
+## Abstract properties (necessarily)
 * `BucketTexture` - Texture of Bucket.
 * `LiquidTexture` - Texture of Liquid.
 * `SlopeTexture` - Texture of Slopes.
 * `WaterfallTexture` - Texture of Waterfall.
 * `FlowTexture` - Texture of Flow.
 
-## Свойства
-Все свойства устанавливаются в методе `SetStaticDefaults()`
-* `Opacity` (float) [0f-1f] {0f} - Непрозрачность жидкости.
-* `WaterfallLength` (int) [0-10] {5} - Длинна водопада.
-* `DustCount` (int) [any] {-1} - Количество частиц при всплеске.
-* `DustType ` (int) [any] {-1} - Тип частиц при всплеске.
-* `Sound` (LegacySoundStyle) [new] {null} - Звук всплеска.
-* `Delay` (int) [any] {0} - Задержка жидкости, она же вязкость.
-* `WaveMaskStrength` (byte) [any] {0} - Сила волны.
-* `ViscosityMask` (byte) [any] {0} - Вязкость волны.
+## Properties
+All properties are set in the method `SetStaticDefaults()`
+* `Opacity` (float) [0f-1f] {0f} - Opacity of liquid.
+* `WaterfallLength` (int) [0-10] {5} - Length of waterfall.
+* `DustCount` (int) [any] {-1} - Number of particles in a splash.
+* `DustType ` (int) [any] {-1} - Type of particles in a splash.
+* `Sound` (LegacySoundStyle) [new] {null} - Sound of splash.
+* `Delay` (int) [any] {0} - Liquid delay, aka viscosity.
+* `WaveMaskStrength` (byte) [any] {0} - Power of wave.
+* `ViscosityMask` (byte) [any] {0} - Wave viscosity.
 
-## Авто Свойства
-Эти свойства для чтения. Вы можете использовать их для своих целей.
-* `Type` (int) - Тип этой жидкости.
-* `BucketType` (int) - Тип ведра для этой жидкости.
-* `Mod` (Mod) - Этот мод. (библиотека)
-* `Name` (string) - Имя этой жидкости. (Вы можете изменить это переопределив это)
-* `FullName` (string) - Полное внутреннее имя этой жидкости.
+## Auto Properties
+These properties are readable. You can use them for your own purposes.
+* `Type` (int) - Type of this liquid.
+* `BucketType` (int) - Bucket type for this liquid.
+* `Mod` (Mod) - This mod. (lib)
+* `Name` (string) - Name of this liquid. (You can change this, override this)
+* `FullName` (string) - Full internal name of this liquid.
 
-## Методы
-* `void SetStaticDefaults()` {void} - Для установки свойств.
-* `void OnCollision(int i, int j, Entity entity)` {void} - Вызывается каждый раз если любая сущность в этой жидкости.
-* `bool OnInLiquid(Entity entity)` {true} - Вызывается один раз если любая сущность вошла в эту жидкость.
-* `bool OnOutLiquid(Entity entity)` {true} - Вызывается один раз если любая сущность вышла из этой жидкости.
-* `bool OnUpdate(Liquid liquid)` {true} - Вызывается каждый раз при обновлении этой жидкости.
-* `bool OnBucket(Item bucket)` {true} - Вызывается каждый раз при использовании ведра этой жидкости.
-* `void OnTilePlaceByLiquid(int i, int j, int liquidType)` {void} - Вызывается один раз после того как эта жидкость вызвала реакцию с другой жидкостью.
+## Methods
+* `void SetStaticDefaults()` {void} - Used for set properties.
+* `void OnCollision(int i, int j, Entity entity)` {void} - Called whenever any entity is in this liquid.
+* `bool OnInLiquid(Entity entity)` {true} - Called once if any entity has entered this liquid.
+* `bool OnOutLiquid(Entity entity)` {true} - Called once if any entity has left this liquid.
+* `bool OnUpdate(Liquid liquid)` {true} - Called every time this fluid is refreshed.
+* `bool OnBucket(Item bucket)` {true} - Called every time a bucket of this liquid is used.
+* `void OnTilePlaceByLiquid(int i, int j, int liquidType)` {void} - Called once after this liquid has caused a reaction with another liquid.
