@@ -1,1 +1,1 @@
-Welcome to the LiquidLib wiki!
+Добро пожаловать на вики LiquidLib!
