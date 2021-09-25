@@ -23,6 +23,7 @@ namespace TestLiquid.Liquids.Oil
             DustType = DustID.Asphalt;
             Sound = new LegacySoundStyle(SoundID.Splash, 0);
             Delay = 5;
+            Drown = true;
             LiquidLoader.CollisionGet(Type, LiquidID.Water)
                 .SetTileType(TileID.Diamond)
                 .SetSound(SoundID.LiquidsWaterLava);
@@ -74,6 +75,7 @@ All properties are set in the method `SetStaticDefaults()`
 * `DustType ` (int) [any] {-1} - **Type of particles in a splash.**
 * `Sound` (LegacySoundStyle) [new] {null} - **Sound of splash.**
 * `Delay` (int) [any] {0} - **Liquid delay, aka viscosity.**
+* `Drown` (bool) [any] {true} - **If true, player and town NPC can drown in this liquid.**
 * `WaveMaskStrength` (byte) [any] {0} - **Power of wave.**
 * `ViscosityMask` (byte) [any] {0} - **Wave viscosity.**
 
