@@ -95,3 +95,4 @@ These properties are readable. You can use them for your own purposes.
 * `bool OnUpdate(Liquid liquid)` {true} - **Called every time this fluid is refreshed.**
 * `bool OnBucket(Item bucket)` {true} - **Called every time a bucket of this liquid is used.**
 * `void OnTilePlaceByLiquid(int i, int j, int liquidType)` {void} - **Called once after this liquid has caused a reaction with another liquid.**
+* `void OnCatchFish(Projectile projectile, ref FishingAttempt fisher)` {void} - **Called once before fishing.**
