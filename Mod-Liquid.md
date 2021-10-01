@@ -95,6 +95,8 @@ These properties are readable. You can use them for your own purposes.
 * `bool OnInLiquid(Entity entity)` {true} - **Called once if any entity has entered this liquid.**
 * `bool OnOutLiquid(Entity entity)` {true} - **Called once if any entity has left this liquid.**
 * `bool OnUpdate(Liquid liquid)` {true} - **Called every time this fluid is refreshed.**
+* `void OnRandomUpdate(int i, int j)` {void} - **Called randomly.**
+* `void OnCatchFish(Projectile projectile, ref FishingAttempt fisher)` {void} - **Called once before fishing.**
 * `bool OnBucket(Item bucket)` {true} - **Called every time a bucket of this liquid is used.**
 * `void OnTilePlaceByLiquid(int i, int j, int liquidType)` {void} - **Called once after this liquid has caused a reaction with another liquid.**
 * `void OnCatchFish(Projectile projectile, ref FishingAttempt fisher)` {void} - **Called once before fishing.**
