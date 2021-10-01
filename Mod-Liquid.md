@@ -12,6 +12,7 @@ namespace TestLiquid.Liquids.Oil
         public override string SlopeTexture => "TestLiquid/Liquids/Oil/oil_slope";
         public override string WaterfallTexture => "TestLiquid/Liquids/Oil/oil_waterfall";
         public override string FlowTexture => "TestLiquid/Liquids/Oil/oil_flow";
+        public override bool AddOnlyBucket => false;
 
         public override void SetStaticDefaults()
         {
@@ -66,6 +67,7 @@ Info for next description:
 * `FlowTexture` - **Texture of Flow.**
 
 ![oil-flow.png](https://i.ibb.co/M1w6tzm/oil-flow.png)
+* `AddOnlyBucket` (bool) [any] - **Add only a bucket.**
 
 ## Properties
 All properties are set in the method `SetStaticDefaults()`
