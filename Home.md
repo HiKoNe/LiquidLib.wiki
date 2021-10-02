@@ -6,7 +6,7 @@ _max mod liquids: 61(2^6-3)_
 
 _my patreon https://www.patreon.com/hikone_
 
-## Demo Images
+## Demo Gallery
 
 HiKoNe: "Oilfield"
 
