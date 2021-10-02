@@ -12,6 +12,6 @@ HiKoNe: "Oilfield"
 
 ![Oilfield](https://i.ibb.co/CtLY7Yz/demo1.png)
 
-SupairoTeddy: "Max liquids"
+SupairoTeddy: "Max liquids" - tester
 
 ![Max-liquids](https://i.ibb.co/k1h2KMw/Max-liquids.png)
