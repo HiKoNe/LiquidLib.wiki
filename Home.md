@@ -10,4 +10,8 @@ _my patreon https://www.patreon.com/hikone_
 
 HiKoNe: "Oilfield"
 
-![demo1](https://i.ibb.co/CtLY7Yz/demo1.png)
+![Oilfield](https://i.ibb.co/CtLY7Yz/demo1.png)
+
+SupairoTeddy: "Max liquids"
+
+![Max-liquids](https://i.ibb.co/k1h2KMw/Max-liquids.png)
