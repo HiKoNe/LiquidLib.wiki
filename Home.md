@@ -1,6 +1,6 @@
 Welcome to the LiquidLib wiki!
 
-_max mod liquids: 61(2^6-3)_
+_max mod liquids: 61(inf)_
 
 **Here you will find all the information about this library.**
 
