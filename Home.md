@@ -4,8 +4,6 @@ _max mod liquids: 61(inf)_
 
 **Here you will find all the information about this library.**
 
-_my patreon https://www.patreon.com/hikone_
-
 ## Demo Gallery
 
 SupairoTeddy: "Max liquids" - tester$
