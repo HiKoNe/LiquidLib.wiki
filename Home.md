@@ -4,6 +4,8 @@ _max mod liquids: 61(inf)_
 
 **Here you will find all the information about this library.**
 
+[HiKoNe's Mods](https://forums.terraria.org/index.php?threads/hikones-mods.109167/)
+
 ## Demo Gallery
 
 SupairoTeddy: "Max liquids" - tester$
